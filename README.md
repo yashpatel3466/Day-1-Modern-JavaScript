@@ -1,10 +1,9 @@
-# Day-1-Modern-JavaScript
+
 
 # Day 1 – Modern JavaScript (ES6+)
 
-## Internship Details
-- **Company:** Aexaware Infotech
-- **Role:** Full Stack Developer Intern (MERN + AI/ML)
+## Details
+
 - **Task:** Day 1 – Modern JavaScript I
 
 ## Objective
